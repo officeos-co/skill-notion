@@ -1,38 +1,21 @@
-# @officeos/skill-notion
+# Notion
 
-Notion integration skill for [Office OS](https://github.com/officeos-co) — search, read, create, and manage pages, blocks, databases, and to-do items.
+Search, read, create, and manage Notion pages, blocks, and to-do items.
 
-## Install
+## Categories
 
-```bash
-eaos skill install notion
-```
-
-Or from the Office OS dashboard under **Skills > Install**.
-
-## Actions
-
-- `search` — Search pages and databases
-- `read_page` — Read a page's content
-- `create_page` — Create a new page
-- `list_blocks` — List child blocks of a page or block
-- `add_block` — Add a block to a page
-- `update_block` — Update an existing block
-- `delete_block` — Delete a block
-- `add_todo` — Add a to-do item
-- `update_todo` — Update a to-do item
-- `query_database` — Query a Notion database
+- Productivity
+- Documents
 
 ## Credentials
 
-- **Integration Token** — Create at [notion.so/my-integrations](https://www.notion.so/my-integrations)
+| Key | Label | Kind |
+|-----|-------|------|
+| `api_key` | Internal Integration Token | password |
 
-## Development
+## Installation
 
-```bash
-npm install
-# Skill is defined in skill.ts using @officeos/skill-sdk
-```
+This skill is included in [EnterpriseAgentOS](https://officeos.co) and requires no separate installation.
 
 ## License
 
